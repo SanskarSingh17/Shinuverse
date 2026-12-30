@@ -1,0 +1,762 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24143f">
+  <meta name="description" content="A little universe made with love for Shinu.">
+  <title>SHINUVERSE ✦ Shinu &amp; Sansy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="stars" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="background-music" loop preload="none">
+    <source src="Happy Birthday Instrumental – Elegant Piano Harp Version (Calm & Soothing) - Happy Birthday Song Universe.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- OPENING SCREEN -->
+  <section id="intro-screen" class="intro-screen">
+    <div class="intro-stars">✦　✧　♡　✦　✧</div>
+
+    <div class="intro-content">
+      <div class="intro-small">A SPECIAL MESSAGE FOR SOMEONE SPECIAL</div>
+
+      <div class="intro-heart">💗</div>
+
+      <p class="intro-eyebrow">THE UNIVERSE HAS A MESSAGE</p>
+
+      <h1 class="intro-heading">
+        Happy Birthday,<br>
+        <span>My Shinu!</span>
+      </h1>
+
+      <p class="intro-description">
+        Someone has made a little universe just for you.
+        And trust me, it's filled with love. ❤️
+      </p>
+
+      <button id="enter-intro" class="primary-button" type="button">
+        Enter your surprise ✨
+      </button>
+
+      <p class="intro-hint">Psst... turn your sound on for extra magic ♫</p>
+    </div>
+  </section>
+
+  <!-- PASSWORD GATE -->
+  <main id="gate" class="gate-screen hidden">
+    <div class="gate-card glass">
+
+      <div class="tiny-label">
+        A LITTLE UNIVERSE, MADE JUST FOR YOU
+      </div>
+
+      <div class="lock-orbit">
+        <span class="orbit-heart">♥</span>
+        <span class="lock">🔐</span>
+      </div>
+
+      <p class="eyebrow">
+        psst... someone has a surprise for you
+      </p>
+
+      <h1>
+        Welcome to<br>
+        <span class="gradient-text">SHINUVERSE</span>
+      </h1>
+
+      <p class="gate-copy">
+        Two birthdays. Two people. One little universe.<br>
+        Can you unlock our tiny secret?
+      </p>
+
+      <p class="gate-message-intro">
+        I know your birthday is still a few hours away...
+        but I'm sharing this little surprise early.
+        Let's see if you can guess the password before your birthday! 😉
+      </p>
+
+      <form id="password-form" class="password-form">
+        <label class="sr-only" for="password">
+          Secret password
+        </label>
+
+        <input
+          id="password"
+          type="password"
+          inputmode="numeric"
+          maxlength="4"
+          placeholder="Enter the 4-digit secret"
+          autocomplete="off"
+          required
+        >
+
+        <button class="primary-button" type="submit">
+          Unlock my universe <span>♡</span>
+        </button>
+
+        <p id="gate-message" class="gate-message">
+          Hint: a special day, just four digits 😉
+        </p>
+      </form>
+
+      <div class="gate-footer">MADE WITH ♡ BY SANSY</div>
+    </div>
+  </main>
+
+  <!-- MAIN WEBSITE -->
+  <div id="app" class="app hidden">
+
+    <!-- NAVIGATION: hidden in slide mode -->
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Shinuverse home">
+        ✦ SHINUVERSE
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        type="button">
+        ☰
+      </button>
+
+      <nav id="nav" class="nav">
+        <a href="#story">Our story</a>
+        <a href="#cake">Birthday cake</a>
+        <a href="#cat-video">Cat video</a>
+        <a href="#shinu">That's Shinu</a>
+        <a href="#play">Play</a>
+        <a href="#letter">A letter</a>
+      </nav>
+
+      <button
+        id="sound-toggle"
+        class="sound-toggle"
+        aria-label="Toggle background music"
+        type="button">
+        ♫ <span>Sound off</span>
+      </button>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero section-wrap">
+
+      <div class="hero-copy">
+        <div class="pill">
+          <span class="pulse-dot"></span>
+          A WORLD THAT'S ONLY YOURS
+        </div>
+
+        <p class="eyebrow">01 JANUARY · THE SHINU DAY</p>
+
+        <h1>
+          Hey, <span class="gradient-text">Shinu!</span><br>
+          Look what Sansy made. ♡
+        </h1>
+
+        <p class="hero-description">
+          A tiny universe filled with our memories, your favourite things,
+          silly fights, little surprises and a whole lot of love.
+        </p>
+
+        <div class="hero-actions">
+          <!-- <a class="primary-button" href="#story">
+            Explore our universe <span>→</span>
+          </a> -->
+
+          <button id="surprise-btn" class="secondary-button" type="button">
+            Give me a surprise ✨
+          </button>
+        </div>
+
+        <div class="hero-note">
+          Warning: may cause smiling, blushing &amp; saying
+          “pagal h tu” 😂
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="planet planet-back"></div>
+        <div class="planet planet-front"></div>
+
+        <div class="floating-tag tag-one">Shinu ♡</div>
+        <div class="floating-tag tag-two">Sansy ✦</div>
+
+        <div class="couple-scene"
+             aria-label="Two cute cartoon characters sitting together">
+
+          <div class="moon"></div>
+
+          <div class="character boy">
+            <div class="hair"></div>
+            <div class="face">
+              <i class="eye left"></i>
+              <i class="eye right"></i>
+              <i class="smile"></i>
+              <i class="blush left"></i>
+              <i class="blush right"></i>
+            </div>
+            <div class="body"></div>
+          </div>
+
+          <div class="character girl">
+            <div class="hair"></div>
+            <div class="face">
+              <i class="eye left"></i>
+              <i class="eye right"></i>
+              <i class="smile"></i>
+              <i class="blush left"></i>
+              <i class="blush right"></i>
+            </div>
+            <div class="body"></div>
+            <span class="hairbow">✿</span>
+          </div>
+
+          <span class="scene-heart heart-a">♥</span>
+          <span class="scene-heart heart-b">♥</span>
+
+          <div class="scene-caption">
+            you + me, under every sky
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OLD COUNTDOWN: REMOVED FROM THE SLIDE DECK BY JAVASCRIPT -->
+    <section class="countdown-section section-wrap">
+      <div class="countdown-card glass">
+        <div>
+          <p class="eyebrow">THE BIG DAY IS GETTING CLOSER</p>
+          <h2>
+            Countdown to <span class="gradient-text">Shinu Day</span> 🎂
+          </h2>
+          <p id="countdown-note" class="muted">
+            A little more waiting, a whole lot of love.
+          </p>
+        </div>
+
+        <div id="countdown" class="countdown-grid">
+          <div>
+            <strong id="days">--</strong>
+            <span>days</span>
+          </div>
+          <div>
+            <strong id="hours">--</strong>
+            <span>hours</span>
+          </div>
+          <div>
+            <strong id="minutes">--</strong>
+            <span>minutes</span>
+          </div>
+          <div>
+            <strong id="seconds">--</strong>
+            <span>seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section id="story" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTERS OF US</p>
+        <h2>Once upon a <span class="gradient-text">Vibe...</span></h2>
+        <p>
+          Some dates become more than dates.
+          They become our favourite chapters.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-icon">🌱</div>
+          <div class="timeline-card glass">
+            <span class="date">07 JUNE 2021</span>
+            <h3>The day our story began</h3>
+            <p>
+              Met on Vibe. Little did we know that one hello
+              would become such a big part of our lives.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-icon">💌</div>
+          <div class="timeline-card glass">
+            <span class="date">30 JUNE 2022</span>
+            <h3>The first proposal</h3>
+            <p>
+              A special question, sent through Telegram.
+              One more page in our story.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-icon">❤️</div>
+          <div class="timeline-card glass">
+            <span class="date">30 SEPTEMBER 2022</span>
+            <h3>Finally, us.</h3>
+            <p>
+              The day we became “we”.
+              And honestly, my favourite notification ever.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item birthday-chapter">
+          <div class="timeline-icon">🎂</div>
+          <div class="timeline-card glass">
+            <span class="date">01 JANUARY 2027</span>
+            <h3>Your day, my favourite human</h3>
+            <p>
+              A new year, your birthday, and another reason
+              to celebrate you.
+            </p>
+            <span class="birthday-status" id="birthday-status">
+              The birthday surprise is waiting...
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BIRTHDAY CAKE -->
+    <section id="cake" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE BIRTHDAY MAGIC</p>
+        <h2>Make a <span class="gradient-text">wish, Shinu!</span> 🎂</h2>
+        <p>
+          This cake is made of love, a little sweetness
+          and unlimited kisses from Sansy.
+        </p>
+      </div>
+
+      <div class="birthday-cake-card glass">
+        <div class="cake-decoration" aria-hidden="true">
+          ✨　🎈　✨
+        </div>
+
+        <div class="cake-illustration" aria-label="Birthday cake">
+          <div class="cake-candle">
+            <span class="candle-flame">🔥</span>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <h3>Happy Birthday, My Shinu! ❤️</h3>
+        <p>
+          Close your eyes, make a beautiful wish
+          and imagine Sansy standing right beside you.
+        </p>
+
+        <button id="cake-wish-button" class="primary-button" type="button">
+          Make my birthday wish ✨
+        </button>
+
+        <p id="cake-message" class="cake-message" aria-live="polite">
+          Your wish is waiting for a little magic...
+        </p>
+      </div>
+    </section>
+
+    <!-- LOVE BALLOONS -->
+    <section id="balloons" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">FIVE LITTLE REASONS</p>
+        <h2>Pop a balloon, <span class="gradient-text">get some love!</span> 🎈</h2>
+        <p>
+          Each balloon has a little message from Sansy.
+          Tap them one by one.
+        </p>
+      </div>
+
+      <div class="balloon-area glass" id="love-balloons">
+        <button class="love-balloon balloon-one"
+          data-message="Your smile can turn even my worst day into a beautiful one. ❤️"
+          aria-label="Pop balloon one" type="button">
+          <span>♥</span>
+        </button>
+
+        <button class="love-balloon balloon-two"
+          data-message="I love your cute, childish and mischievous side. Never change, Shinu! 🧸"
+          aria-label="Pop balloon two" type="button">
+          <span>♥</span>
+        </button>
+
+        <button class="love-balloon balloon-three"
+          data-message="Even your angry 'LEAVE ME ALONE' messages are part of our little story. 😂"
+          aria-label="Pop balloon three" type="button">
+          <span>♥</span>
+        </button>
+
+        <button class="love-balloon balloon-four"
+          data-message="Thank you for caring for me and making me feel loved. 🥺"
+          aria-label="Pop balloon four" type="button">
+          <span>♥</span>
+        </button>
+
+        <button class="love-balloon balloon-five"
+          data-message="I want a lifetime of adventures, laughter and stargazing with you. Always. 🌙"
+          aria-label="Pop balloon five" type="button">
+          <span>♥</span>
+        </button>
+
+        <div id="balloon-message" class="balloon-message" aria-live="polite">
+          Choose a balloon and discover your message. 💗
+        </div>
+      </div>
+    </section>
+
+    <!-- CAT VIDEO -->
+    <section id="cat-video" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">A VERY IMPORTANT INTERRUPTION</p>
+        <h2>Because you deserve <span class="gradient-text">some cats!</span> 🐱</h2>
+        <p>
+          A little cat break, specially selected for my favourite human.
+          Don't ask why. Just enjoy. 😂
+        </p>
+      </div>
+
+      <div class="cat-video-card glass">
+        <div class="cat-video-heading">
+          <span>🐾</span>
+          <div>
+            <h3>Shinu's tiny cat cinema</h3>
+            <p>Reserved for cuteness overload.</p>
+          </div>
+          <span>🐾</span>
+        </div>
+
+        <div class="cat-video-frame">
+          <video
+            id="cat-video-player"
+            controls
+            playsinline
+            preload="metadata"
+            poster="cat-video-poster.svg">
+            <source src="1798055733219506.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+
+        <p class="cat-video-caption">
+          If these cats don't make you smile,
+          Sansy will have to try harder. ❤️
+        </p>
+      </div>
+    </section>
+
+    <!-- THAT'S SHINU -->
+    <section id="shinu" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">A VERY SCIENTIFIC STUDY</p>
+        <h2>That's <span class="gradient-text">Shinu</span> 😂</h2>
+        <p>One girl. Many moods. Unlimited cuteness.</p>
+      </div>
+
+      <div class="mood-grid">
+        <button class="mood-card glass" data-mood="Cute & childish" type="button">
+          <span>🧸</span>
+          <b>Cute &amp; childish</b>
+          <small>Certified cutie behaviour</small>
+        </button>
+
+        <button class="mood-card glass" data-mood="Naughty & mischievous" type="button">
+          <span>😈</span>
+          <b>Naughty &amp; mischievous</b>
+          <small>Innocent? Hmm. Sure.</small>
+        </button>
+
+        <button class="mood-card glass" data-mood="Angry mode" type="button">
+          <span>🌋</span>
+          <b>Angry mode</b>
+          <small>Proceed with caution</small>
+        </button>
+
+        <button class="mood-card glass" data-mood="Emotional & sensitive" type="button">
+          <span>🥺</span>
+          <b>Emotional &amp; sensitive</b>
+          <small>Handle with extra love</small>
+        </button>
+
+        <button class="mood-card glass" data-mood="Caring & loving" type="button">
+          <span>💗</span>
+          <b>Caring &amp; loving</b>
+          <small>Biggest heart award</small>
+        </button>
+
+        <button class="mood-card glass" data-mood="Possessive mode" type="button">
+          <span>👀</span>
+          <b>Possessive mode</b>
+          <small>“Who was that?” 😂</small>
+        </button>
+      </div>
+
+      <div class="anger-box glass">
+        <div class="anger-emoji">😤</div>
+
+        <div>
+          <span class="date">OFFICIAL SHINU PHRASE</span>
+          <h3>“LEAVE ME ALONE”</h3>
+          <p>
+            Usually appears after Sansy says something dirty-minded
+            or calls her “Moti”.
+          </p>
+        </div>
+
+        <button id="sorry-btn" class="secondary-button" type="button">
+          Say sorry 🥺
+        </button>
+      </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section id="memories" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE PIECES OF FOREVER</p>
+        <h2>Our <span class="gradient-text">memory corner</span> 💗</h2>
+        <p>
+          Even the smallest moments become special
+          when they belong to us.
+        </p>
+      </div>
+
+      <div class="memory-grid">
+        <article class="memory-card glass">
+          <div class="memory-icon">🌱</div>
+          <span class="date">THE BEGINNING</span>
+          <h3>One hello on Vibe</h3>
+          <p>07 June 2021. The beginning of something neither of us could have imagined.</p>
+        </article>
+
+        <article class="memory-card glass">
+          <div class="memory-icon">💌</div>
+          <span class="date">THE QUESTION</span>
+          <h3>A little courage</h3>
+          <p>30 June 2022. One special question that changed our story.</p>
+        </article>
+
+        <article class="memory-card glass">
+          <div class="memory-icon">❤️</div>
+          <span class="date">OUR DAY</span>
+          <h3>Shinu and Sansy</h3>
+          <p>30 September 2022. Two people, one relationship and countless memories ahead.</p>
+        </article>
+
+        <article class="memory-card glass">
+          <div class="memory-icon">✨</div>
+          <span class="date">STILL WRITING</span>
+          <h3>More memories to come</h3>
+          <p>Our story isn't finished. The best chapters are still waiting for us.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FUN ZONE -->
+    <section id="play" class="section-wrap content-section">
+      <div class="section-heading">
+        <p class="eyebrow">TIME TO PLAY</p>
+        <h2>Shinu's <span class="gradient-text">fun zone</span> 🎮</h2>
+        <p>Let's see how well you know this little universe.</p>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card glass">
+          <div class="game-icon">💘</div>
+          <h3>How well do you know us?</h3>
+          <p>Take a tiny quiz about our story and your favourite things.</p>
+          <button class="secondary-button game-start" data-game="quiz" type="button">
+            Play the quiz →
+          </button>
+        </article>
+
+        <article class="game-card glass">
+          <div class="game-icon">🍫</div>
+          <h3>Kinder Joy surprise</h3>
+          <p>Tap an egg and discover a tiny collectible surprise.</p>
+          <button class="secondary-button game-start" data-game="egg" type="button">
+            Open an egg →
+          </button>
+        </article>
+
+        <article class="game-card glass">
+          <div class="game-icon">🎡</div>
+          <h3>Spin the love wheel</h3>
+          <p>Let fate pick your compliment, memory or silly mission.</p>
+          <button class="secondary-button game-start" data-game="wheel" type="button">
+            Spin it →
+          </button>
+        </article>
+      </div>
+
+      <div id="game-panel" class="game-panel glass hidden" aria-live="polite">
+        <button id="close-game" class="close-button" aria-label="Close game" type="button">
+          ×
+        </button>
+        <div id="game-content"></div>
+      </div>
+    </section>
+
+    <!-- OUR FUTURE -->
+    <section class="section-wrap future-section">
+      <div class="future-card glass">
+        <div class="future-art">
+          🏡 <span>🌙</span><span>✨</span><span>👨‍👩‍👧‍👦</span>
+        </div>
+
+        <div>
+          <p class="eyebrow">A LITTLE DAYDREAM</p>
+
+          <h2>
+            Our someday, <span class="gradient-text">our forever.</span>
+          </h2>
+
+          <p>
+            A home full of laughter, adventures around the world,
+            Northeast mountain trails, starry nights, silly arguments,
+            growing old together... and apparently five tiny humans.
+            HAHAHA. 😂
+          </p>
+
+          <p class="muted">
+            No rush. Just a future I like imagining with you.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section id="letter" class="section-wrap content-section letter-section">
+      <div class="letter-card">
+        <div class="letter-stamp">♡</div>
+
+        <p class="eyebrow">FROM SANSY, WITH LOVE</p>
+
+        <h2>For my <span class="gradient-text">Shinu</span> 💌</h2>
+
+        <p class="letter-intro">
+          Some things are easier to feel than to say.
+          But today, I want to try.
+        </p>
+
+        <div class="letter-body">
+          <p>
+            Shinu, you make my ordinary days feel special.
+            Your cute childish side, your mischief, your little angry
+            moments, your caring heart — all these little pieces make
+            you <em>you</em>. And I love the happiness you bring into
+            my life, even in moments when we're just talking about nothing.
+          </p>
+
+          <p>
+            When I imagine the future, I picture adventures with you,
+            travelling to beautiful places, hiking through the mountains,
+            sitting under a sky full of stars, building a home full of
+            warmth and laughter, and growing old together.
+            And yes, I remember the five-kids plan. 😂
+          </p>
+
+          <p>
+            I don't know every detail of what life has planned for us,
+            but I know that the thought of making more memories with you
+            makes me smile. I hope we keep choosing each other, learning
+            each other, laughing together and making even the simplest
+            days worth remembering.
+          </p>
+
+          <p class="letter-sign">
+            Happy Birthday, my Shinu.<br>
+            <span>Always your Sansy ❤️</span>
+          </p>
+        </div>
+
+        <button id="letter-reveal" class="primary-button" type="button">
+          Read it again, slowly ♡
+        </button>
+      </div>
+    </section>
+
+    <!-- BIRTHDAY FINALE -->
+    <section id="birthday-finale" class="section-wrap content-section hidden">
+      <div class="finale-card glass">
+        <div class="finale-stars">✦　✨　♡　✨　✦</div>
+
+        <p class="eyebrow">THE MOMENT YOU'VE BEEN WAITING FOR</p>
+
+        <h2>
+          HAPPY BIRTHDAY,
+          <span class="gradient-text">MY SHINU!</span>
+        </h2>
+
+        <div class="finale-cake">🎂</div>
+
+        <p>
+          May your smile never fade, your dreams come true
+          and your heart always feel loved.
+        </p>
+
+        <h3>Shinu ❤️ Sansy</h3>
+
+        <p class="finale-signature">
+          This little universe will always have a place
+          that's only yours.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-stars">✦　♡　✧　♡　✦</div>
+      <h2>Shinu <span>♡</span> Sansy</h2>
+      <p>Two hearts. One little universe.</p>
+      <small>
+        MADE WITH ALL THE LOVE IN THE WORLD · SHINUVERSE
+      </small>
+    </footer>
+
+  </div>
+
+  <!-- GENERAL SURPRISE MODAL -->
+  <div id="modal" class="modal hidden"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="modal-title">
+
+    <div class="modal-card glass">
+      <button id="modal-close" class="close-button" aria-label="Close" type="button">
+        ×
+      </button>
+
+      <div id="modal-emoji" class="modal-emoji">💗</div>
+      <h2 id="modal-title">A little surprise</h2>
+      <p id="modal-text"></p>
+
+      <button id="modal-ok" class="primary-button" type="button">
+        Awww ♡
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
