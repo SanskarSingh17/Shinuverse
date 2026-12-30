@@ -13,7 +13,7 @@
 
 const PASSWORD = "1701";
 
-const BIRTHDAY_DATE = new Date(Date.now() + 30_000);
+const BIRTHDAY_DATE = new Date(2027, 0, 1, 0, 0, 0);
 
 const $ = (selector, parent = document) =>
   parent.querySelector(selector);
